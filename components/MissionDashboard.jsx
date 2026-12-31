@@ -151,7 +151,7 @@ export default function MissionDashboard({ initialData }) {
       if (data.alertTriggered) {
         setBanner({
           type: 'success',
-          text: `🎉 ${fmt2(data.metrics.cumulativeMt)} MT! Celebration WhatsApp sent to Mr. Vinod!`,
+          text: `🎉 ${fmt2(data.metrics.cumulativeMt)} MT! Celebration WhatsApp sent to Mr. Niranjan!`,
         });
       } else if (data.alertResult?.success === false) {
         setBanner({
@@ -335,11 +335,11 @@ export default function MissionDashboard({ initialData }) {
             <div>
               {state.milestoneAlertSent ? (
                 <span className="font-semibold text-amber-300">
-                  ✓ Celebration WhatsApp sent to Mr. Vinod ({fmt2(state.milestoneAlertValue)} MT)
+                  ✓ Celebration WhatsApp sent to Mr. Niranjan ({fmt2(state.milestoneAlertValue)} MT)
                 </span>
               ) : (
                 <span>
-                  ⚡ Auto WhatsApp armed for <strong className="text-amber-300">Mr. Vinod</strong> at{' '}
+                  ⚡ Auto WhatsApp armed for <strong className="text-amber-300">Mr. Niranjan</strong> at{' '}
                   <strong className="text-white">{fmt2(livePreview.targetMt)} MT</strong>
                 </span>
               )}
