@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-emerald: #0a4427;
+  --brand-emerald-dark: #062d19;
+  --brand-gold: #e7c258;
+}
+
+body {
+  background-color: #061b11;
+  color: #f8fafc;
+}
