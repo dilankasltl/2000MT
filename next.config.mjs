@@ -5,6 +5,9 @@ const nextConfig = {
   },
   experimental: {
     serverComponentsExternalPackages: ['@resvg/resvg-js'],
+    outputFileTracingIncludes: {
+      '/api/**': ['./lib/fonts/**/*'],
+    },
   },
 };
 
